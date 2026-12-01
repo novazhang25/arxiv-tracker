@@ -1,25 +1,19 @@
-# 🚀 Daily arXiv Tracker (November 30, 2026)
+# 🚀 Daily arXiv Tracker (December 01, 2026)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
-### [El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes](http://arxiv.org/abs/2611.37922v1)
-* **Date**: `2026-11-27` | **Authors**: Ignacio Gustin, Kahn Shah, Austin Cheng et al. | [[PDF]](http://arxiv.org/pdf/2611.37922v1.pdf)
-* **Abstract**: Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A discovery agent proposed chemical changes and predicted how each would affect spin relaxation. Sp...
+### [exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs](http://arxiv.org/abs/2611.41837v1)
+* **Date**: `2026-11-30` | **Authors**: Fabian Langkabel, Fabio Tarocco, Pi A. B. Haase et al. | [[PDF]](http://arxiv.org/pdf/2611.41837v1.pdf)
+* **Abstract**: The density matrix renormalization group (DMRG) is the method of choice for large active spaces in strongly correlated molecules. We present exa-dmrg, an open-source DMRG program that scales to hundreds of GPUs or thousands of CPU cores. The accuracy of DMRG is set by the bond dimension $D$, and on GPUs the largest affordable $D$ is usually limited...
 
 ---
 
-### [Quantum computation of nuclear observables using LCU techniques](http://arxiv.org/abs/2611.37604v1)
-* **Date**: `2026-11-27` | **Authors**: Rohit M. Shinde, Chandan Sarma, Praveen C. Srivastava | [[PDF]](http://arxiv.org/pdf/2611.37604v1.pdf)
-* **Abstract**: We present a quantum computing framework for calculating the reduced matrix elements of the electric quadrupole ($\mathcal{M}_{E2}$) and magnetic dipole ($\mathcal{M}_{M1}$) moments within the nuclear shell model. The operators are expanded as weighted sums of Pauli strings, and their expectation values are obtained using the Hadamard test of linea...
+### [Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques](http://arxiv.org/abs/2611.41812v1)
+* **Date**: `2026-11-30` | **Authors**: Anna Matsekh, John Golden, Reuben Tate et al. | [[PDF]](http://arxiv.org/pdf/2611.41812v1.pdf)
+* **Abstract**: Product formula methods for Hamiltonian simulation, or Trotterization, have long become a standard approximation approach in quantum computing. Based on the fundamental Lie-Trotter-Suzuki formulas, Trotterization remains an active area of quantum algorithm research, even in the presence of highly competitive alternatives, such as the quantum singul...
 
 ---
 
-### [Entanglement pumping under limited control in solid-state quantum registers](http://arxiv.org/abs/2611.37529v1)
-* **Date**: `2026-11-27` | **Authors**: Daniel L. Dulog, Yu Liu, Martin B. Plenio | [[PDF]](http://arxiv.org/pdf/2611.37529v1.pdf)
-* **Abstract**: Remote entanglement generation is essential for distributed quantum computing and quantum networks. Entanglement distillation improves fidelity by consuming several low-fidelity pairs to produce fewer high-fidelity ones, but restricted qubit availability and register controllability limit its implementation in solid-state registers. Entanglement pu...
-
----
-
-### [Framework for Solving Quadratic Unconstrained Optimization Problem on a Gate Architecture](http://arxiv.org/abs/2611.37161v1)
-* **Date**: `2026-11-27` | **Authors**: Vladimir Yatsulevich, Viktor Lobachev, Anna Ksel et al. | [[PDF]](http://arxiv.org/pdf/2611.37161v1.pdf)
-* **Abstract**: One of the promising areas in quantum computing today is quantum optimization. Many applied optimization problems, such as the courier distribution problem, protein docking, portfolio optimization, and others, can be effectively solved using quantum optimization algorithms. Quantum computers today represent the noisy intermediate-scale quantum era....
+### [Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application](http://arxiv.org/abs/2611.41716v1)
+* **Date**: `2026-11-30` | **Authors**: Christopher Erickson, Annie Ray, Aleksei V. Ivanov et al. | [[PDF]](http://arxiv.org/pdf/2611.41716v1.pdf)
+* **Abstract**: As error-corrected quantum computers develop beyond early demonstrations, they are expected to evolve through a series of breakthrough systems at different scales. In this paper, we study error-corrected quantum computing at the MegaQuOp scale, defined informally as the regime where a QEC code can support on the order of a million quantum operation...
