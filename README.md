@@ -1,4 +1,4 @@
-# 🚀 Daily arXiv Tracker (December 05, 2026)
+# 🚀 Daily arXiv Tracker (December 06, 2026)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
