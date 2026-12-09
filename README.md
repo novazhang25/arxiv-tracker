@@ -1,25 +1,31 @@
-# 🚀 Daily arXiv Tracker (December 08, 2026)
+# 🚀 Daily arXiv Tracker (December 09, 2026)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
-### [Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing](http://arxiv.org/abs/2612.11609v1)
-* **Date**: `2026-12-07` | **Authors**: Heramb Kumar Karil, Selvagangai C., Foram P. Shingala et al. | [[PDF]](http://arxiv.org/pdf/2612.11609v1.pdf)
-* **Abstract**: Real-time fault-tolerant quantum error correction (QEC) on planar surface codes motivates decoders combining high accuracy with hardware-amenable operations. Weighted Union-Find (WUF) is an attractive alternative to Minimum-Weight Perfect Matching (MWPM), but suffers a persistent logical error rate (LER) gap under realistic noise. We trace this gap...
+### [Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum](http://arxiv.org/abs/2612.13573v1)
+* **Date**: `2026-12-08` | **Authors**: Krishna Kant Singh, Jannik Luboeinski, Ashwin Kumar Karnad et al. | [[PDF]](http://arxiv.org/pdf/2612.13573v1.pdf)
+* **Abstract**: Quadratic Unconstrained Binary Optimization (QUBO) can be used to describe a wide range of optimization problems. Quantum annealers are suitable for solving QUBO-formulated problems, however, recent studies have demonstrated that neuromorphic hardware and SNNs have a strong potential for solving QUBO problems as well. Nevertheless, direct and syste...
 
 ---
 
-### [Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces](http://arxiv.org/abs/2612.11020v1)
-* **Date**: `2026-12-07` | **Authors**: Yingjian Liu, César Feniou, Emiel Koridon et al. | [[PDF]](http://arxiv.org/pdf/2612.11020v1.pdf)
-* **Abstract**: We present an end-to-end quantum algorithm with explicit fault-tolerant resource estimates for simulating the full six-dimensional nuclear dynamics of a diatomic molecule scattering from a metal surface on a classically fitted potential energy surface. Its central component is a quantum circuit that coherently evaluates the corrugation-reducing pro...
+### [Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks](http://arxiv.org/abs/2612.13563v1)
+* **Date**: `2026-12-08` | **Authors**: Jingjie Zhou, Zihheng Liang, Bo Song | [[PDF]](http://arxiv.org/pdf/2612.13563v1.pdf)
+* **Abstract**: Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits. However, path optimization and its computational cost remain challenging in scaling up atom arrays. Here, we develop an atomic rea...
 
 ---
 
-### [Tunneling spectroscopy of proximitized metal phthalocyanines from nonequilibrium Green's functions](http://arxiv.org/abs/2612.10886v1)
-* **Date**: `2026-12-07` | **Authors**: Oscar Moreno Segura, Riku Tuovinen | [[PDF]](http://arxiv.org/pdf/2612.10886v1.pdf)
-* **Abstract**: Magnetic molecules on superconductors provide a chemically tunable setting for the interplay of local magnetic moments and Cooper pairing, which scanning tunneling spectroscopy resolves at the single-molecule level. We study the metal phthalocyanines ZnPc, CoPc, FePc, and MnPc, and analyze how their low-energy differential conductance and tunneling...
+### [Unitary Reconstruction of Distant CXs](http://arxiv.org/abs/2612.13501v1)
+* **Date**: `2026-12-08` | **Authors**: Reece Robertson, Josey Stevens, Adrian Romer et al. | [[PDF]](http://arxiv.org/pdf/2612.13501v1.pdf)
+* **Abstract**: Geometrically constrained quantum computing units exhibit a loss in fidelity when implementing circuits that necessitate two-qubit gates between qubits that are not directly connected. Using two recently developed methods to reconstruct the unitary part of a noisy quantum channel, this work studies the degradation of fidelity in controlled-NOT oper...
 
 ---
 
-### [Entanglement-aware Quantum States Preparation via Local-Unitary Normalization and Graph Search](http://arxiv.org/abs/2612.10810v1)
-* **Date**: `2026-12-07` | **Authors**: Yuanfeng Wang, Qiang Zheng, Yongzhen Xu et al. | [[PDF]](http://arxiv.org/pdf/2612.10810v1.pdf)
-* **Abstract**: Quantum state preparation~(QSP) is a fundamental task in quantum computing and serves as a critical component in quantum algorithms, simulation, and benchmarking. Most existing QSP techniques synthesize target states directly from their amplitude representations, while largely overlooking the underlying entanglement structures. In this work, we exp...
+### [Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation](http://arxiv.org/abs/2612.13462v1)
+* **Date**: `2026-12-08` | **Authors**: Matthew Tremba, Paul Hovland, Jan Hückelheim et al. | [[PDF]](http://arxiv.org/pdf/2612.13462v1.pdf)
+* **Abstract**: Trustworthy quantum computing requires verifying that compilation preserves circuit functionality within an acceptable error budget, particularly in the era of AI-proposed and implemented optimizations. Transformations such as Clifford+T synthesis introduce controlled approximations, making exact equivalence an overly restrictive verification crite...
+
+---
+
+### [Self-Consistent Sample-Based Quantum Diagonalization for Orbital-Optimized Electronic Structure](http://arxiv.org/abs/2612.12997v1)
+* **Date**: `2026-12-08` | **Authors**: Fatemeh Ghasemi | [[PDF]](http://arxiv.org/pdf/2612.12997v1.pdf)
+* **Abstract**: Sample-based quantum diagonalization (SQD) provides a quantum-classical framework for reconstructing correlated electronic states through quantum sampling and classical subspace diagonalization. Leveraging the capabilities of SQD, we develop a self-consistent sample-based quantum diagonalization (SC-SQD) framework that integrates quantum sampling, ...
