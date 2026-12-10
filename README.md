@@ -1,31 +1,25 @@
-# 🚀 Daily arXiv Tracker (December 09, 2026)
+# 🚀 Daily arXiv Tracker (December 10, 2026)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
-### [Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum](http://arxiv.org/abs/2612.13573v1)
-* **Date**: `2026-12-08` | **Authors**: Krishna Kant Singh, Jannik Luboeinski, Ashwin Kumar Karnad et al. | [[PDF]](http://arxiv.org/pdf/2612.13573v1.pdf)
-* **Abstract**: Quadratic Unconstrained Binary Optimization (QUBO) can be used to describe a wide range of optimization problems. Quantum annealers are suitable for solving QUBO-formulated problems, however, recent studies have demonstrated that neuromorphic hardware and SNNs have a strong potential for solving QUBO problems as well. Nevertheless, direct and syste...
+### [Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology](http://arxiv.org/abs/2612.15363v1)
+* **Date**: `2026-12-09` | **Authors**: Ahmed Shokry, Hsuan-Cheng Wu, Abhishek Shringi et al. | [[PDF]](http://arxiv.org/pdf/2612.15363v1.pdf)
+* **Abstract**: Solving partial differential equations is a leading scientific application envisioned for quantum computing. For problems modeled by wave equations, waves often propagate in heterogeneous media, where variations in wave speed prevents the quantum Fourier transform from diagonalizing the wave operator. A finite-difference discretization gives a spar...
 
 ---
 
-### [Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks](http://arxiv.org/abs/2612.13563v1)
-* **Date**: `2026-12-08` | **Authors**: Jingjie Zhou, Zihheng Liang, Bo Song | [[PDF]](http://arxiv.org/pdf/2612.13563v1.pdf)
-* **Abstract**: Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits. However, path optimization and its computational cost remain challenging in scaling up atom arrays. Here, we develop an atomic rea...
+### [Molecules in Neutron-Star Magnetic Fields from a Magnetic Green's Function in Multiresolution Analysis](http://arxiv.org/abs/2612.14894v1)
+* **Date**: `2026-12-09` | **Authors**: Armen Harutyunyan, Florian A. Bischoff | [[PDF]](http://arxiv.org/pdf/2612.14894v1.pdf)
+* **Abstract**: The electronic structure of molecules in a magnetic field of more than $B=10^{12}\,\text{G} = 425\,B_0$ is computed using a new Green's function approach in multiresolution analysis (MRA) in the Hartree--Fock formalism, extending the treatable field strengths by several orders of magnitude. No specific structure or orientation, e.g. along the magne...
 
 ---
 
-### [Unitary Reconstruction of Distant CXs](http://arxiv.org/abs/2612.13501v1)
-* **Date**: `2026-12-08` | **Authors**: Reece Robertson, Josey Stevens, Adrian Romer et al. | [[PDF]](http://arxiv.org/pdf/2612.13501v1.pdf)
-* **Abstract**: Geometrically constrained quantum computing units exhibit a loss in fidelity when implementing circuits that necessitate two-qubit gates between qubits that are not directly connected. Using two recently developed methods to reconstruct the unitary part of a noisy quantum channel, this work studies the degradation of fidelity in controlled-NOT oper...
+### [Exploiting Network Dynamics for Distributed Quantum Sensing via Cyclic Causal Routing](http://arxiv.org/abs/2612.14806v1)
+* **Date**: `2026-12-09` | **Authors**: Binke Xia, Yuxiang Yang | [[PDF]](http://arxiv.org/pdf/2612.14806v1.pdf)
+* **Abstract**: Traditionally, distributed quantum sensing (DQS) focuses on using multipartite entanglement to surpass classical precision limits. By contrast, the network dynamics, including inter-node propagation and routing geometry, is either neglected or regarded as detrimental. Here, we establish network dynamics itself as a metrological resource for DQS. We...
 
 ---
 
-### [Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation](http://arxiv.org/abs/2612.13462v1)
-* **Date**: `2026-12-08` | **Authors**: Matthew Tremba, Paul Hovland, Jan Hückelheim et al. | [[PDF]](http://arxiv.org/pdf/2612.13462v1.pdf)
-* **Abstract**: Trustworthy quantum computing requires verifying that compilation preserves circuit functionality within an acceptable error budget, particularly in the era of AI-proposed and implemented optimizations. Transformations such as Clifford+T synthesis introduce controlled approximations, making exact equivalence an overly restrictive verification crite...
-
----
-
-### [Self-Consistent Sample-Based Quantum Diagonalization for Orbital-Optimized Electronic Structure](http://arxiv.org/abs/2612.12997v1)
-* **Date**: `2026-12-08` | **Authors**: Fatemeh Ghasemi | [[PDF]](http://arxiv.org/pdf/2612.12997v1.pdf)
-* **Abstract**: Sample-based quantum diagonalization (SQD) provides a quantum-classical framework for reconstructing correlated electronic states through quantum sampling and classical subspace diagonalization. Leveraging the capabilities of SQD, we develop a self-consistent sample-based quantum diagonalization (SC-SQD) framework that integrates quantum sampling, ...
+### [Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability](http://arxiv.org/abs/2612.14749v1)
+* **Date**: `2026-12-09` | **Authors**: Tongfu Lü, Junde Wu | [[PDF]](http://arxiv.org/pdf/2612.14749v1.pdf)
+* **Abstract**: Image denoising is a canonical ill-posed inverse problem whose computational cost grows with the number of pixels $N$, and it has become the bottleneck in hyperspectral imaging, video processing and medical imaging. Quantum computing carries an $N$-dimensional datum in $\log N$ qubits, opening a new complexity path for neighbourhood statistics, tra...
