@@ -1,31 +1,19 @@
-# 🚀 Daily arXiv Tracker (December 23, 2026)
+# 🚀 Daily arXiv Tracker (December 24, 2026)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
-### [Identifying and correcting finite-pulse-time errors in trapped-ion entangling gates via SPELL](http://arxiv.org/abs/2612.37503v1)
-* **Date**: `2026-12-22` | **Authors**: Daniel Cohen, Michael Fromm, Theeraphot Sriarunothai et al. | [[PDF]](http://arxiv.org/pdf/2612.37503v1.pdf)
-* **Abstract**: Progress in quantum computing requires understanding the mechanisms that limit gate performance, devising schemes to suppress them, and validating them experimentally. Here, we demonstrate a diagnosis--repair--validation cycle for an entangling gate in a microwave-driven trapped-ion register with a static magnetic-field gradient. Compressive gate-s...
+### [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](http://arxiv.org/abs/2612.39362v1)
+* **Date**: `2026-12-23` | **Authors**: Francisco A. Delesma, Moritz Leucke, Patrick Rinke et al. | [[PDF]](http://arxiv.org/pdf/2612.39362v1.pdf)
+* **Abstract**: Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms. In this work, we present a low-scaling RPA implementation for finite systems within the numeric atom-centered orbital framework based on the space-...
 
 ---
 
-### [Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet](http://arxiv.org/abs/2612.37412v1)
-* **Date**: `2026-12-22` | **Authors**: Sudipto Das, Domonkos Svastits, Aritra Sen et al. | [[PDF]](http://arxiv.org/pdf/2612.37412v1.pdf)
-* **Abstract**: Electron spin states confined in semiconductor quantum dots constitute a promising physical platform for the realization of a scalable, universal quantum computing architecture. In such devices, readout is typically achieved by Pauli-blockade spin-to-charge conversion in a double quantum dot (DQD) and subsequent charge sensing using a nearby quantu...
+### [Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings](http://arxiv.org/abs/2612.39224v1)
+* **Date**: `2026-12-23` | **Authors**: Farida Farsian, Francesco Schillirò, Andrea Bulgarelli et al. | [[PDF]](http://arxiv.org/pdf/2612.39224v1.pdf)
+* **Abstract**: Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs). This work is, to our knowledge, the first to apply QML to image classification in the field of strong gravitational lens finding which is the binary classification of s...
 
 ---
 
-### [Q-STEP: Scaling Distributed Quantum Execution via Depth-Aware Workload Decomposition](http://arxiv.org/abs/2612.37233v1)
-* **Date**: `2026-12-22` | **Authors**: Shuwen Kan, Panayiotis Christou, Kaixun Hua et al. | [[PDF]](http://arxiv.org/pdf/2612.37233v1.pdf)
-* **Abstract**: Distributed quantum computing (DQC) can execute circuits beyond the operating envelope of a single quantum processor. Circuit cutting supports this model by decomposing circuits for independent execution and classical reconstruction, but exponential sampling overhead and cut-minimization objectives that ignore execution constraints limit its utilit...
-
----
-
-### [A Tale of Multiple Observers: Quantum Reference Frames in Gauge Systems and Gravity](http://arxiv.org/abs/2612.37167v1)
-* **Date**: `2026-12-22` | **Authors**: Julian De Vuyst | [[PDF]](http://arxiv.org/pdf/2612.37167v1.pdf)
-* **Abstract**: Gauge symmetries create redundancies in the description of a system, so they blur what the physically relevant degrees of freedom are. Quantum reference frames (QRFs) are a tool to extract the physical information by creating gauge-invariant quantities. A particular case we investigate is gravity, where the gauge transformations are diffeomorphisms...
-
----
-
-### [Unitary Designs with Optimal Non-Clifford Resources and Depth](http://arxiv.org/abs/2612.37065v1)
-* **Date**: `2026-12-22` | **Authors**: Guoding Liu | [[PDF]](http://arxiv.org/pdf/2612.37065v1.pdf)
-* **Abstract**: The wide applications of random quantum circuits motivate efficient constructions of unitary designs. Since non-Clifford gates are costly in fault-tolerant quantum computing, minimizing magic cost is crucial. In this work, we break the $\widetildeΩ(nk)$ barrier of random $t$-doped Clifford circuits by designing a diagonal phase sampler that convert...
+### [Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification](http://arxiv.org/abs/2612.38891v1)
+* **Date**: `2026-12-23` | **Authors**: Carlos Ribes-García, Yolanda Vives-Gilabert, José-David Martín-Guerrero | [[PDF]](http://arxiv.org/pdf/2612.38891v1.pdf)
+* **Abstract**: Integrating Variational Quantum Circuits (VQCs) into classical neural networks offers theoretical expressivity advantages but is severely constrained by the dimensional bottlenecks of noisy intermediate-scale quantum (NISQ) devices. Scaling qubits to match standard Transformer embedding dimensions creates intractable computational overhead. In this...
