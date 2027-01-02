@@ -1,4 +1,4 @@
-# 🚀 Daily arXiv Tracker (January 01, 2027)
+# 🚀 Daily arXiv Tracker (January 02, 2027)
 
 > Focus: Quantum Chemistry / NISQ / VQE / Quantum Computing / QML / Electronic Structure
 
